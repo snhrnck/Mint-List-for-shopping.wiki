@@ -28,6 +28,3 @@ Tap the gear icon in the top right corner of the main screen.
 *   **Confirm deletion:** If this toggle is on, the app will ask for confirmation before deleting lists in the history.
 *   **Clear history:** Completely deletes all old lists and clears the app cache.
 *   **Support the author:** If you enjoy the app, you can support the developer. Tap the button, choose a convenient network (Polygon, Base, BNB Chain, Solana, or Tron), copy the address, and send any amount.
-
-## 🐾 Secret Feature
-Try tapping "Support the author", copying a wallet address, and see what happens next. Make sure your sound is on!
